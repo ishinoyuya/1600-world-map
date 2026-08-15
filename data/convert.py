@@ -82,8 +82,8 @@ NAME_JA = {
     "Tuʻi Tonga Empire": "トゥイ・トンガ帝国",
 }
 
-# 地域モード用の区分。モスクワ大公国のみヨーロッパと東アジア・東南アジアの
-# 両方に属する(他の年代版のロシアと同じ扱い)。
+# 地域モード用の区分。モスクワ大公国はヨーロッパのみに属する
+# (東アジア・東南アジアモードには含めない)。
 REGIONS = {
     "europe": [
         "Sweden", "Poland-Llituania", "Denmark-Norway", "Holy Roman Empire",
@@ -109,7 +109,7 @@ REGIONS = {
     "easia": [
         "Ming Chinese Empire", "Japan (Warring States)", "Korea", "Đại Việt",
         "Ayutthaya", "Cambodia", "Laos", "Lan Na", "Shan states", "Pegu",
-        "Malacca", "Aceh", "Tsardom of Muscovy",
+        "Malacca", "Aceh",
     ],
     "oceania": [
         "Tuʻi Tonga Empire",
